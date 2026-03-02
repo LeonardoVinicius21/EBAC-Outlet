@@ -25,6 +25,7 @@ header, footer {
 
 .sobre .texto {
   flex: 1;
+  font-weight: bold;  
 }
 
 .produtos {
